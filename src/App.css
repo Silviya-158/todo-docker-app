@@ -1,0 +1,25 @@
+.app { min-height: 100vh; display: flex; justify-content: center; padding: 24px; background: #f5f7fa; }
+.card { width: 100%; max-width: 640px; background: #fff; border-radius: 16px; box-shadow: 0 8px 24px rgba(0,0,0,0.08); padding: 32px; }
+h1 { text-align: center; color: #16a34a; margin-bottom: 24px; }
+.input-row { display: flex; gap: 8px; margin-bottom: 16px; }
+.input-row input, .edit-input { flex: 1; padding: 10px 12px; border: 1px solid #d1d5db; border-radius: 8px; font-size: 15px; }
+.btn { padding: 10px 16px; border: none; border-radius: 8px; cursor: pointer; font-size: 14px; font-weight: 600; }
+.btn.primary { background: #16a34a; color: #fff; }
+.btn.primary:hover { background: #15803d; }
+.btn.filter { background: #e5e7eb; color: #374151; }
+.btn.filter.active { background: #2563eb; color: #fff; }
+.btn.small { padding: 6px 10px; font-size: 13px; }
+.btn.success { background: #16a34a; color: #fff; }
+.btn.danger { background: #dc2626; color: #fff; }
+.stats { display: flex; justify-content: space-between; margin-bottom: 16px; font-size: 14px; color: #4b5563; }
+.filters { display: flex; gap: 8px; margin-bottom: 16px; }
+.task-list { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.task { display: flex; align-items: center; gap: 10px; padding: 12px; border: 1px solid #e5e7eb; border-radius: 10px; flex-wrap: wrap; }
+.task.done .text { text-decoration: line-through; color: #9ca3af; }
+.text { flex: 1; }
+.actions { display: flex; gap: 6px; }
+.empty { text-align: center; color: #6b7280; padding: 24px; }
+@media (max-width: 480px) {
+  .card { padding: 20px; }
+  .stats { flex-direction: column; gap: 4px; }
+}
