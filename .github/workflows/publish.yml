@@ -30,6 +30,6 @@ jobs:
         with:
           context: .
           push: true
-          tags: silviyadharshini15/todo-app:latest/silviyadharshini15
+          tags: silviyadharshini15/todo-app:latest
 
 
